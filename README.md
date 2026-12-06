@@ -1,53 +1,74 @@
 # Hi, I'm Brian Ndung'u
 
-**Software Engineer · Backend, APIs, AI & Machine Learning** · Computer Science, Chuka University · Kenya 🇰🇪
+**Full-Stack Software Engineer · AI & Machine Learning** · Computer Science, Chuka University · Kenya 🇰🇪
 
-I design and ship production-minded software end to end: secure REST APIs, well-modelled
-relational data, and clean frontends on top. My core stack is **Java / Spring Boot** and
-**Python / FastAPI**, with **React + TypeScript** on the client. I care about the things that
-make software trustworthy in the real world: correct data models, real authentication,
-payment flows that survive network failures, and tests that prove it works.
+Good engineering starts with understanding the problem before choosing the stack. I build across
+web, mobile, desktop, systems and applied AI, choosing languages and tools for performance,
+maintainability and architectural fit rather than habit. I ship software end to end: data model,
+backend, interface, payments, tests and deployment.
 
 [Portfolio](https://ray100-art.github.io/) ·
 [LinkedIn](https://www.linkedin.com/in/brian-ndung-u-7a0a31345/) ·
 [Email](mailto:ndungub058@gmail.com) ·
-[WhatsApp](https://wa.me/254110908913)
+[WhatsApp](https://wa.me/254113544825) ·
+[CV](https://ray100-art.github.io/Brian-Ndungu-CV.pdf)
+
+**Experience:** Software Engineer, Global Solutions (UK, remote), May 2026 to present ·
+Software Engineer Intern, Ministry of Health, Kenya, May to Aug 2026
 
 ---
 
-## Featured work
+## Featured work (all live)
 
-### [ParkNairobi](https://github.com/ray100-art/Park-Nairobi-Frontend): smart parking for Kenyan towns
-Live bay map, nearest-bay search, bookings, **M-Pesa payments with status polling**, and sensor
-entry/exit events feeding occupancy in real time, plus an admin console for operators.
-Backed by a Spring Boot API with role-based access, Flyway migrations, WebSocket updates and an
-authenticated, idempotent M-Pesa callback.
-[Live demo](https://ray100-art.github.io/Park-Nairobi-Frontend/) · [Backend API](https://github.com/ray100-art/Park-Nairobi-Backend)
-`Java 21` `Spring Boot 3` `MySQL` `JavaScript` `Leaflet` `Docker` `Nginx`
+### [Sokoni](https://github.com/ray100-art/SokoniApp): shopping app for Android and the web
+One TypeScript codebase shipped as an Android app and a website. 266 products across 14 categories,
+flash deals, search, wishlist, cart, checkout, order tracking, returns and reviews, plus an admin
+console for stock, orders and sales. Business rules such as stock limits and unpaid-order expiry are
+enforced in the database with row-level security.
+[Live site](https://sokonikenya.netlify.app) · [Download for Android](https://github.com/ray100-art/SokoniApp/releases/latest/download/Sokoni.apk)
+`React Native` `Expo Router` `TypeScript` `Supabase` `PostgreSQL` `Edge Functions`
+
+### [ParkNairobi](https://github.com/ray100-art/Park-Nairobi-Backend): smart parking for Kenyan towns
+Find a free bay on a live map, hold it for 15 minutes and pay with **M-Pesa**. Bay status comes
+straight from sensor entry/exit events and reaches every open map in real time over WebSockets.
+Role-based access, Flyway migrations and an authenticated, idempotent payment callback.
+[Live demo](https://parknairobi.netlify.app) · [Web client](https://github.com/ray100-art/Park-Nairobi-Frontend)
+`Java 21` `Spring Boot 3` `MySQL` `STOMP over WebSocket` `Leaflet` `Docker` `Flyway`
+
+### [TrainSMART](https://github.com/ray100-art/trainsmart-backend): registry for healthcare-worker training
+A replacement for an ageing national training registry: sessions, attendance, test scores, a
+certificate approval pipeline and a public page where anyone can verify a certificate.
+[Live demo](https://trainsmart-fronted.vercel.app) · [Web client](https://github.com/ray100-art/trainsmart-fronted)
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy 2` `Alembic` `React 19` `TypeScript` `TanStack Query` `Zod`
 
 ### [DaktariAssist](https://github.com/ray100-art/DaktariAssist): AI clinical second opinion
-Checks a clinician's proposed diagnosis against vitals and symptoms and returns red flags,
-differentials and recommended tests as **structured JSON parsed into typed Java objects** instead of free text,
-so the output is dependable enough to build on.
-`Java 21` `Spring Boot 3` `LLM integration` `Llama 3.3 70B` `Groq` `Prompt engineering`
+A clinician enters a case; deterministic safety scores run first, then an LLM reviews the proposed
+diagnosis and returns red flags, differentials and recommended tests as **validated structured output
+parsed into typed objects**, so the result is dependable enough to build on.
+[Live demo](https://daktariassist.onrender.com)
+`Java 21` `Spring Boot 4` `LLM integration` `GPT-OSS 120B` `Groq` `Docker` `GitHub Actions`
 
-### [DRIP Commerce](https://github.com/ray100-art/DRIP---ECOMMERCE-BACKEND): e-commerce platform
-REST backend with **JWT authentication (BCrypt + signed tokens)**, catalogue, orders and
-**M-Pesa STK Push checkout** (Safaricom Daraja API), paired with a
-[storefront](https://github.com/ray100-art/DRIP--ECOMMERCE-FRONTED) featuring search, wishlist, cart and admin.
-`Java 17` `Spring Boot 3` `Spring Security` `JPA/Hibernate` `MySQL`
+### [DRIP](https://github.com/ray100-art/DRIP---ECOMMERCE-BACKEND): online store
+173 products, guest checkout with **M-Pesa STK Push** or cash on delivery, order tracking by link and
+an admin console. JWT authentication with BCrypt-hashed passwords.
+[Live store](https://dripkenya.netlify.app) · [Storefront code](https://github.com/ray100-art/DRIP--ECOMMERCE-FRONTED)
+`Java 17` `Spring Boot 3` `Spring Security` `JPA` `MySQL` `JavaScript`
 
-### [School Record Management System](https://github.com/ray100-art/SchoolRecordManagementSystem)
-Desktop system for students, teachers, grades, attendance and fees, with admin and teacher roles,
-BCrypt-hashed credentials and a PostgreSQL backend.
-`Java 21` `JavaFX` `PostgreSQL` `JUnit 5`
+### HotelLux Karen: booking site for a garden hotel in Nairobi
+Live room availability, bookings with airport transfers, self-service changes for guests and a
+staff dashboard.
+[Live site](https://hotellux-karen.onrender.com)
+`React 19` `TypeScript` `Vite` `Tailwind CSS 4` `Node.js` `Express 5` `Zod` `SQLite`
 
 <details>
-<summary><b>More: algorithms and AI foundations</b></summary>
+<summary><b>More projects</b></summary>
 
+- **In progress:** ScoutBridge AI (football scouting from full-match evidence), CryptoBot (trading research with walk-forward validation), Orchestrator (Android app for chatting with AI models using your own keys)
+- **School Record Management System:** JavaFX desktop app for students, teachers, grades, attendance and fees, with role-based access and PostgreSQL
 - [Expert Diagnostic System](https://github.com/ray100-art/ExpertDiagnosticSystem): Prolog rule-based expert system that diagnoses 11 computer faults and explains its reasoning chain
+- [DevApex Technologies](https://github.com/ray100-art/DevApex-Technologies): company website
 - [Tournament Sort](https://github.com/ray100-art/TournamentSortAlgorithm): O(n log n) knockout-bracket sort in C++
-- [Selection Sort](https://github.com/ray100-art/SelectionSortAlgorithm): C implementation with heap allocation and input validation
+- [Selection Sort](https://github.com/ray100-art/SelectionSortAlgorithm): strict ANSI C with heap allocation and input validation
 
 </details>
 
@@ -55,30 +76,23 @@ BCrypt-hashed credentials and a PostgreSQL backend.
 
 ## What I bring
 
-**Backend & API engineering**
-- RESTful API design: resource modelling, validation, pagination, consistent error contracts, OpenAPI docs
-- Authentication and authorization: JWT, password hashing (BCrypt), role-based access control
-- Payment integration: mobile-money (M-Pesa) flows, asynchronous callbacks and idempotent processing
-- Layered architecture (controller → service → repository), dependency injection, SOLID principles
+**Full-stack web engineering:** scalable backends, secure service design, authentication and
+role-based access, mobile-money payment flows with idempotent callbacks, and responsive interfaces.
 
-**Data**
-- Relational modelling and normalisation, SQL, indexing, transactions
-- Schema migrations (Alembic, JPA) and ORM use without losing sight of the SQL underneath
+**Mobile & desktop:** cross-platform apps with React Native and Expo, native Android with Kotlin and
+Jetpack Compose, and JavaFX desktop applications.
 
-**AI & Machine Learning**
-- LLM application design: prompt engineering, structured outputs, guardrails and failure handling
-- Knowledge representation and rule-based inference; machine-learning fundamentals and model evaluation
+**Applied AI & data systems:** LLM integration (Claude, GPT-OSS, Llama), prompt engineering,
+validated model output, AI agents, WhatsApp AI chatbots, machine learning with LightGBM and pandas,
+backtesting and walk-forward validation.
 
-**Quality & delivery**
-- Automated testing at every level: unit, integration and end-to-end (JUnit, pytest, Vitest, Playwright)
-- Git workflows, pull requests and code review; CI with GitHub Actions
-- Containerisation with Docker, Nginx reverse proxying, Linux, and static/cloud hosting
+**Automation:** webhook workflows, data pipelines, scheduled jobs and CI/CD.
 
-**Professional**
-- Turning loosely defined, real-world problems (parking, clinics, schools, retail) into scoped, working software
-- Working directly with non-technical stakeholders and explaining trade-offs in plain language
-- Clear technical writing: READMEs, API documentation and design notes
-- Agile delivery: small increments, frequent feedback, and ownership from idea to deployment
+**Low-level & systems:** C and C++ systems programming, OpenGL graphics, Linux.
+
+**Engineering practice:** systems design, software architecture and infrastructure, relational data
+modelling, automated testing at every level, clear documentation, and working directly with
+non-technical stakeholders.
 
 ---
 
@@ -86,14 +100,14 @@ BCrypt-hashed credentials and a PostgreSQL backend.
 
 | | |
 |---|---|
-| **Languages** | Java · Python · TypeScript · JavaScript · SQL · C · C++ · Prolog |
-| **Backend** | Spring Boot (Web, Security, Data JPA) · FastAPI · SQLAlchemy · Pydantic · Hibernate |
-| **Frontend** | React · Vite · Tailwind CSS · TanStack Query · React Router · Leaflet |
-| **Data** | PostgreSQL · MySQL · SQLite · Alembic |
-| **AI / ML** | LLM APIs (Groq, Llama) · structured outputs · expert systems |
+| **Languages** | Python · Java · Kotlin · TypeScript · JavaScript · C · C++ · SQL and PL/pgSQL · PHP · Prolog · HTML and CSS · Bash · PowerShell |
+| **Web** | React · Next.js · Astro · Tailwind CSS · Spring Boot · FastAPI · Flask · Node.js with Express |
+| **Mobile** | React Native with Expo · Android with Kotlin and Jetpack Compose |
+| **AI / ML** | LLM APIs (Claude, GPT-OSS, Llama via Groq) · structured outputs · AI agents · LightGBM · pandas · expert systems |
+| **Data** | PostgreSQL · MySQL · SQLite · TiDB · Supabase · Flyway · Alembic · Prisma |
 | **Testing** | JUnit 5 · pytest · Vitest · Testing Library · Playwright |
-| **DevOps & tools** | Docker · Nginx · GitHub Actions · Git · Maven · Linux · Netlify |
-| **Desktop** | JavaFX · FXML |
+| **Delivery** | Docker · Nginx · GitHub Actions · Render · Netlify · Vercel · EAS Build · M-Pesa Daraja · Linux |
+| **Desktop & systems** | JavaFX · OpenGL |
 
 ---
 
@@ -106,5 +120,5 @@ BCrypt-hashed credentials and a PostgreSQL backend.
 
 ---
 
-**Open to** backend, full-stack and AI engineering roles and internships.
+**Open to** software engineering roles, technical consulting and freelance MVP builds.
 The fastest way to reach me is [email](mailto:ndungub058@gmail.com).
