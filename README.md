@@ -40,14 +40,54 @@ I like problems where software meets the real world: a payment that must settle 
 
 ## Toolbox
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,spring,fastapi,react,nextjs,nodejs,express,tailwind,astro,androidstudio,postgres,mysql,sqlite,supabase,prisma,docker,githubactions,linux,vercel,netlify&perline=9&theme=dark">
-    <img alt="Java, Kotlin, Python, TypeScript, JavaScript, C, C++, Spring, FastAPI, React, Next.js, Node.js, Express, Tailwind CSS, Astro, Android Studio, PostgreSQL, MySQL, SQLite, Supabase, Prisma, Docker, GitHub Actions, Linux, Vercel, Netlify" src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,spring,fastapi,react,nextjs,nodejs,express,tailwind,astro,androidstudio,postgres,mysql,sqlite,supabase,prisma,docker,githubactions,linux,vercel,netlify&perline=9&theme=light">
-  </picture>
-</p>
+<table>
+  <tr>
+    <td width="120"><b>Languages</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,html,css&perline=12&theme=dark">
+        <img alt="Java, Kotlin, Python, TypeScript, JavaScript, C, C++, HTML, CSS" src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,html,css&perline=12&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="120"><b>Frameworks</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,hibernate,fastapi,react,nextjs,vite,nodejs,express,deno,tailwind,astro,androidstudio&perline=12&theme=dark">
+        <img alt="Spring Boot, Hibernate, FastAPI, React, Next.js, Vite, Node.js, Express, Deno, Tailwind CSS, Astro, Android Studio" src="https://skillicons.dev/icons?i=spring,hibernate,fastapi,react,nextjs,vite,nodejs,express,deno,tailwind,astro,androidstudio&perline=12&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="120"><b>Data</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,prisma&perline=12&theme=dark">
+        <img alt="PostgreSQL, MySQL, SQLite, Supabase, Prisma" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,prisma&perline=12&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="120"><b>Delivery</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,githubactions,maven,gradle,linux,vercel,netlify&perline=12&theme=dark">
+        <img alt="Docker, Git, GitHub, GitHub Actions, Maven, Gradle, Linux, Vercel, Netlify" src="https://skillicons.dev/icons?i=docker,git,github,githubactions,maven,gradle,linux,vercel,netlify&perline=12&theme=light" height="40">
+      </picture>
+    </td>
+  </tr>
+</table>
 
-<p align="center"><sub>Also: n8n · LLM APIs (Claude, GPT-OSS, Llama) · structured outputs · AI agents · LightGBM · pandas · React Native with Expo · Jetpack Compose · JavaFX · M-Pesa Daraja · Flyway · Alembic · Playwright · OpenGL · Prolog</sub></p>
+| | |
+|---|---|
+| **AI** | Claude, OpenAI, Gemini and Groq APIs (GPT-OSS, Llama) · LangGraph agents · MCP tools · structured outputs · LightGBM · pandas |
+| **Mobile** | React Native with Expo · Jetpack Compose · Retrofit · JavaFX for desktop |
+| **Back end** | Spring Security with JWT · WebSockets (STOMP) · SQLAlchemy · Alembic · Flyway · Zod · M-Pesa Daraja |
+| **Front end** | TanStack Query · React Hook Form · Leaflet maps · Motion · WebGL |
+| **Testing** | JUnit · Mockito · pytest · Playwright · in-memory Postgres (PGlite) |
+| **Automation and hosting** | n8n · Render · Neon · Resend |
+| **Also** | OpenGL · Prolog |
 
 ## How I build
 
