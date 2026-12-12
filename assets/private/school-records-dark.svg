@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="470" viewBox="0 0 600 470" role="img" aria-label="School Records: Records Students, staff, attendance and marks; Reports Report cards for every learner; Fees Invoices and payments, upgraded in one transaction; Access Separate admin and teacher logins">
+  <style>
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .glow { animation: drift 9s ease-in-out infinite alternate; }
+    @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+    @keyframes drift { from { transform: translate(0,0) } to { transform: translate(-40px,30px) } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .glow { animation: none } }
+  </style>
+  <defs>
+    <radialGradient id="g-school-records"><stop offset="0" stop-color="#a78bfa" stop-opacity=".22"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <clipPath id="c-school-records"><rect width="600" height="470" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c-school-records)">
+    <rect width="600" height="470" fill="#161b22"/>
+    <circle class="glow" cx="540" cy="40" r="240" fill="url(#g-school-records)"/>
+    <rect width="600" height="5" fill="#a78bfa"/>
+  </g>
+  <rect x=".5" y=".5" width="599" height="469" rx="18" fill="none" stroke="#30363d"/>
+  <text x="32" y="52" font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" letter-spacing="2.5" fill="#7db3f5">DESKTOP APP</text>
+  <rect x="469" y="32" width="99" height="28" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <circle class="pulse" cx="485" cy="46" r="4.5" fill="#a78bfa"/>
+  <text x="496" y="51" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">Complete</text>
+  <text x="31" y="106" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f0f6fc">School Records</text>
+  <line x1="32" x2="568" y1="140" y2="140" stroke="#30363d"/>
+  <text x="32" y="164" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Records</text>
+  <text x="32" y="185" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Students, staff, attendance and marks</text>
+  <line x1="32" x2="568" y1="202" y2="202" stroke="#30363d"/>
+  <text x="32" y="226" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Reports</text>
+  <text x="32" y="247" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Report cards for every learner</text>
+  <line x1="32" x2="568" y1="264" y2="264" stroke="#30363d"/>
+  <text x="32" y="288" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Fees</text>
+  <text x="32" y="309" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Invoices and payments, upgraded in one transaction</text>
+  <line x1="32" x2="568" y1="326" y2="326" stroke="#30363d"/>
+  <text x="32" y="350" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Access</text>
+  <text x="32" y="371" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Separate admin and teacher logins</text>
+  <rect x="32" y="406" width="87" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+    <text x="75.5" y="427" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">Java 21</text><rect x="127" y="406" width="78" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+    <text x="166" y="427" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">JavaFX</text><rect x="213" y="406" width="112" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+    <text x="269" y="427" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">PostgreSQL</text>
+</svg>

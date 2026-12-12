@@ -52,7 +52,7 @@ I like problems where software meets the real world: a payment that must settle 
       <h3>TrainSMART</h3>
       <p>A registry for healthcare-worker training: sessions, test scores, certificate approvals and a public page to verify any certificate. An independent build, not an official MoH system.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React 19</code></p>
-      <p><a href="https://trainsmart-fronted.vercel.app">Live</a> · <a href="https://github.com/briandungu/trainsmart-backend">API</a> · <a href="https://github.com/briandungu/trainsmart-fronted">Web client</a> · <a href="https://briandungu.github.io/work/trainsmart/">Case study</a></p>
+      <p><a href="https://trainsmart-fronted.vercel.app">Live</a> · <a href="https://github.com/briandungu/trainsmart-backend">API</a> · <a href="https://github.com/briandungu/trainsmart-frontend">Web client</a> · <a href="https://briandungu.github.io/work/trainsmart/">Case study</a></p>
     </td>
   </tr>
   <tr>
@@ -77,7 +77,7 @@ I like problems where software meets the real world: a payment that must settle 
       <h3>DRIP</h3>
       <p>An online store with 173 products, guest checkout with M-Pesa STK Push or cash on delivery, order tracking by link and an admin console. Prices and stock are always worked out on the server.</p>
       <p><code>Java 17</code> <code>Spring Boot 3</code> <code>Spring Security</code> <code>MySQL</code></p>
-      <p><a href="https://dripkenya.netlify.app">Live</a> · <a href="https://github.com/briandungu/DRIP---ECOMMERCE-BACKEND">API</a> · <a href="https://github.com/briandungu/DRIP--ECOMMERCE-FRONTED">Storefront</a> · <a href="https://briandungu.github.io/work/drip/">Case study</a></p>
+      <p><a href="https://dripkenya.netlify.app">Live</a> · <a href="https://github.com/briandungu/drip-store-backend">API</a> · <a href="https://github.com/briandungu/drip-store-frontend">Storefront</a> · <a href="https://briandungu.github.io/work/drip/">Case study</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://hotellux-karen.onrender.com"><img src="assets/cards/hotellux.webp" alt="HotelLux Karen home page with a pool at dusk and an availability search"></a>
@@ -91,7 +91,38 @@ I like problems where software meets the real world: a payment that must settle 
 
 **Also live:** [Orchestrator](https://github.com/briandungu/Orchestrator), one Android app for Claude, ChatGPT and Gemini on your own API keys, with agents that use MCP tools and automations that run on a schedule. [Download the APK](https://github.com/briandungu/Orchestrator/releases/latest/download/Orchestrator.apk) · [Case study](https://briandungu.github.io/work/orchestrator/)
 
-**In progress:** [ScoutBridge AI](https://briandungu.github.io/work/scoutbridge/), football scouting where every rating shows the evidence behind it, and [CryptoBot](https://briandungu.github.io/work/cryptobot/), a trading research system with a cost-aware backtester and walk-forward validation. Both are private and I'm happy to walk through them.
+## Private work
+
+Systems built for clients, teams and my own research, which I keep private. I'm happy to demo any of them on a call.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://briandungu.github.io/work/scoutbridge/"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/private/scoutbridge-dark.svg">
+        <img src="assets/private/scoutbridge-light.svg" alt="ScoutBridge AI, in progress: evidence-based football ratings for players, clubs, scouts and admins" width="100%">
+      </picture></a>
+      <p>Football scouting from full-match footage, where every rating shows the evidence behind it. I built the API, database and dashboards.</p>
+      <p><a href="https://briandungu.github.io/work/scoutbridge/">Case study</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://briandungu.github.io/work/cryptobot/"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/private/cryptobot-dark.svg">
+        <img src="assets/private/cryptobot-light.svg" alt="CryptoBot, in research: crypto trading research with cost-aware backtests and walk-forward validation" width="100%">
+      </picture></a>
+      <p>A trading research system that has to prove a model on unseen data before it ever touches real money.</p>
+      <p><a href="https://briandungu.github.io/work/cryptobot/">Case study</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/private/school-records-dark.svg">
+        <img src="assets/private/school-records-light.svg" alt="School Records, complete: desktop app for students, staff, attendance, marks, report cards and fees" width="100%">
+      </picture>
+      <p>A desktop app for running a school: records, report cards and fees, with admin and teacher logins.</p>
+      <p><sub>Demo on request</sub></p>
+    </td>
+  </tr>
+</table>
 
 <sub>Free hosting: projects on Render sleep when idle, so the first load can take up to a minute.</sub>
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="470" viewBox="0 0 600 470" role="img" aria-label="ScoutBridge AI: Ratings Each one shows its sample and links to the clips; Users Players, clubs, scouts and admins; Safeguarding Under-18s hidden until a guardian consents; Quality Every screen tested against WCAG 2.1 AA">
+  <style>
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .glow { animation: drift 9s ease-in-out infinite alternate; }
+    @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+    @keyframes drift { from { transform: translate(0,0) } to { transform: translate(-40px,30px) } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .glow { animation: none } }
+  </style>
+  <defs>
+    <radialGradient id="g-scoutbridge"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".22"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+    <clipPath id="c-scoutbridge"><rect width="600" height="470" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c-scoutbridge)">
+    <rect width="600" height="470" fill="#161b22"/>
+    <circle class="glow" cx="540" cy="40" r="240" fill="url(#g-scoutbridge)"/>
+    <rect width="600" height="5" fill="#2dd4bf"/>
+  </g>
+  <rect x=".5" y=".5" width="599" height="469" rx="18" fill="none" stroke="#30363d"/>
+  <text x="32" y="52" font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" letter-spacing="2.5" fill="#7db3f5">AI · SPORT</text>
+  <rect x="446" y="32" width="122" height="28" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <circle class="pulse" cx="462" cy="46" r="4.5" fill="#2dd4bf"/>
+  <text x="473" y="51" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">In progress</text>
+  <text x="31" y="106" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f0f6fc">ScoutBridge AI</text>
+  <line x1="32" x2="568" y1="140" y2="140" stroke="#30363d"/>
+  <text x="32" y="164" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Ratings</text>
+  <text x="32" y="185" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Each one shows its sample and links to the clips</text>
+  <line x1="32" x2="568" y1="202" y2="202" stroke="#30363d"/>
+  <text x="32" y="226" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Users</text>
+  <text x="32" y="247" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Players, clubs, scouts and admins</text>
+  <line x1="32" x2="568" y1="264" y2="264" stroke="#30363d"/>
+  <text x="32" y="288" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Safeguarding</text>
+  <text x="32" y="309" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Under-18s hidden until a guardian consents</text>
+  <line x1="32" x2="568" y1="326" y2="326" stroke="#30363d"/>
+  <text x="32" y="350" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Quality</text>
+  <text x="32" y="371" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Every screen tested against WCAG 2.1 AA</text>
+  <rect x="32" y="406" width="87" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+    <text x="75.5" y="427" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">FastAPI</text><rect x="127" y="406" width="112" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+    <text x="183" y="427" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">PostgreSQL</text><rect x="247" y="406" width="70" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+    <text x="282" y="427" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">React</text><rect x="325" y="406" width="112" height="32" rx="16" fill="#21262d" stroke="#30363d"/>
+    <text x="381" y="427" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">TypeScript</text>
+</svg>
