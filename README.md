@@ -7,11 +7,11 @@ web, mobile, desktop, systems and applied AI, choosing languages and tools for p
 maintainability and architectural fit rather than habit. I ship software end to end: data model,
 backend, interface, payments, tests and deployment.
 
-[Portfolio](https://ray100-art.github.io/) ·
+[Portfolio](https://briandungu.github.io/) ·
 [LinkedIn](https://www.linkedin.com/in/brian-ndung-u-7a0a31345/) ·
 [Email](mailto:ndungub058@gmail.com) ·
 [WhatsApp](https://wa.me/254113544825) ·
-[CV](https://ray100-art.github.io/Brian-Ndungu-CV.pdf)
+[CV](https://briandungu.github.io/Brian-Ndungu-CV.pdf)
 
 **Experience:** Software Engineer, Global Solutions (UK, remote), May 2026 to present ·
 Software Engineer Intern, Ministry of Health, Kenya, May to Aug 2026
@@ -20,38 +20,38 @@ Software Engineer Intern, Ministry of Health, Kenya, May to Aug 2026
 
 ## Featured work (all live)
 
-### [Sokoni](https://github.com/ray100-art/SokoniApp): shopping app for Android and the web
+### [Sokoni](https://github.com/briandungu/SokoniApp): shopping app for Android and the web
 One TypeScript codebase shipped as an Android app and a website. 266 products across 14 categories,
 flash deals, search, wishlist, cart, checkout, order tracking, returns and reviews, plus an admin
 console for stock, orders and sales. Business rules such as stock limits and unpaid-order expiry are
 enforced in the database with row-level security.
-[Live site](https://sokonikenya.netlify.app) · [Download for Android](https://github.com/ray100-art/SokoniApp/releases/latest/download/Sokoni.apk)
+[Live site](https://sokonikenya.netlify.app) · [Download for Android](https://github.com/briandungu/SokoniApp/releases/latest/download/Sokoni.apk)
 `React Native` `Expo Router` `TypeScript` `Supabase` `PostgreSQL` `Edge Functions`
 
-### [ParkNairobi](https://github.com/ray100-art/Park-Nairobi-Backend): smart parking for Kenyan towns
+### [ParkNairobi](https://github.com/briandungu/Park-Nairobi-Backend): smart parking for Kenyan towns
 Find a free bay on a live map, hold it for 15 minutes and pay with **M-Pesa**. Bay status comes
 straight from sensor entry/exit events and reaches every open map in real time over WebSockets.
 Role-based access, Flyway migrations and an authenticated, idempotent payment callback.
-[Live demo](https://parknairobi.netlify.app) · [Web client](https://github.com/ray100-art/Park-Nairobi-Frontend)
+[Live demo](https://parknairobi.netlify.app) · [Web client](https://github.com/briandungu/Park-Nairobi-Frontend)
 `Java 21` `Spring Boot 3` `MySQL` `STOMP over WebSocket` `Leaflet` `Docker` `Flyway`
 
-### [TrainSMART](https://github.com/ray100-art/trainsmart-backend): registry for healthcare-worker training
+### [TrainSMART](https://github.com/briandungu/trainsmart-backend): registry for healthcare-worker training
 A replacement for an ageing national training registry: sessions, attendance, test scores, a
 certificate approval pipeline and a public page where anyone can verify a certificate.
-[Live demo](https://trainsmart-fronted.vercel.app) · [Web client](https://github.com/ray100-art/trainsmart-fronted)
+[Live demo](https://trainsmart-fronted.vercel.app) · [Web client](https://github.com/briandungu/trainsmart-fronted)
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy 2` `Alembic` `React 19` `TypeScript` `TanStack Query` `Zod`
 
-### [DaktariAssist](https://github.com/ray100-art/DaktariAssist): AI clinical second opinion
+### [DaktariAssist](https://github.com/briandungu/DaktariAssist): AI clinical second opinion
 A clinician enters a case; deterministic safety scores run first, then an LLM reviews the proposed
 diagnosis and returns red flags, differentials and recommended tests as **validated structured output
 parsed into typed objects**, so the result is dependable enough to build on.
 [Live demo](https://daktariassist.onrender.com)
 `Java 21` `Spring Boot 4` `LLM integration` `GPT-OSS 120B` `Groq` `Docker` `GitHub Actions`
 
-### [DRIP](https://github.com/ray100-art/DRIP---ECOMMERCE-BACKEND): online store
+### [DRIP](https://github.com/briandungu/DRIP---ECOMMERCE-BACKEND): online store
 173 products, guest checkout with **M-Pesa STK Push** or cash on delivery, order tracking by link and
 an admin console. JWT authentication with BCrypt-hashed passwords.
-[Live store](https://dripkenya.netlify.app) · [Storefront code](https://github.com/ray100-art/DRIP--ECOMMERCE-FRONTED)
+[Live store](https://dripkenya.netlify.app) · [Storefront code](https://github.com/briandungu/DRIP--ECOMMERCE-FRONTED)
 `Java 17` `Spring Boot 3` `Spring Security` `JPA` `MySQL` `JavaScript`
 
 ### HotelLux Karen: booking site for a garden hotel in Nairobi
@@ -65,10 +65,10 @@ staff dashboard.
 
 - **In progress:** ScoutBridge AI (football scouting from full-match evidence), CryptoBot (trading research with walk-forward validation), Orchestrator (Android app for chatting with AI models using your own keys)
 - **School Record Management System:** JavaFX desktop app for students, teachers, grades, attendance and fees, with role-based access and PostgreSQL
-- [Expert Diagnostic System](https://github.com/ray100-art/ExpertDiagnosticSystem): Prolog rule-based expert system that diagnoses 11 computer faults and explains its reasoning chain
-- [DevApex Technologies](https://github.com/ray100-art/DevApex-Technologies): company website
-- [Tournament Sort](https://github.com/ray100-art/TournamentSortAlgorithm): O(n log n) knockout-bracket sort in C++
-- [Selection Sort](https://github.com/ray100-art/SelectionSortAlgorithm): strict ANSI C with heap allocation and input validation
+- [Expert Diagnostic System](https://github.com/briandungu/ExpertDiagnosticSystem): Prolog rule-based expert system that diagnoses 11 computer faults and explains its reasoning chain
+- [DevApex Technologies](https://github.com/briandungu/DevApex-Technologies): company website
+- [Tournament Sort](https://github.com/briandungu/TournamentSortAlgorithm): O(n log n) knockout-bracket sort in C++
+- [Selection Sort](https://github.com/briandungu/SelectionSortAlgorithm): strict ANSI C with heap allocation and input validation
 
 </details>
 
