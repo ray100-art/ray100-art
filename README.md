@@ -45,65 +45,103 @@ I like problems where software meets the real world: a payment that must settle 
     <td width="150"><b>Languages</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,html,css&perline=12&theme=dark">
-        <img alt="Java, Kotlin, Python, TypeScript, JavaScript, C, C++, HTML, CSS" src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,html,css&perline=12&theme=light" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,go,swift,dart,cs,cpp,c,bash&perline=14&theme=dark">
+        <img alt="Java, Kotlin, Python, TypeScript, JavaScript, Go, Swift, Dart, C#, C++, C, Bash" src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,go,swift,dart,cs,cpp,c,bash&perline=14&theme=light" height="40">
       </picture>
+      <br><sub>SQL · HTML · CSS</sub>
     </td>
   </tr>
   <tr>
-    <td width="120"><b>Frameworks</b></td>
+    <td width="150"><b>AI and ML</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,hibernate,fastapi,react,nextjs,vite,nodejs,express,deno,tailwind,astro,androidstudio&perline=12&theme=dark">
-        <img alt="Spring Boot, Hibernate, FastAPI, React, Next.js, Vite, Node.js, Express, Deno, Tailwind CSS, Astro, Android Studio" src="https://skillicons.dev/icons?i=spring,hibernate,fastapi,react,nextjs,vite,nodejs,express,deno,tailwind,astro,androidstudio&perline=12&theme=light" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda&perline=14&theme=dark">
+        <img alt="PyTorch, TensorFlow, scikit-learn, OpenCV, Anaconda" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda&perline=14&theme=light" height="40">
       </picture>
+      <br><sub>LLM APIs (OpenAI, Claude, Gemini) · LangChain · LangGraph · RAG · vector databases (pgvector, Pinecone) · Hugging Face · MCP · LightGBM · pandas · NumPy</sub>
     </td>
   </tr>
   <tr>
-    <td width="120"><b>Data</b></td>
+    <td width="150"><b>Back end</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,prisma&perline=12&theme=dark">
-        <img alt="PostgreSQL, MySQL, SQLite, Supabase, Prisma" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,prisma&perline=12&theme=light" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express,nestjs,fastapi,django,flask,dotnet,graphql,kafka,rabbitmq&perline=14&theme=dark">
+        <img alt="Spring Boot, Hibernate, Node.js, Express, NestJS, FastAPI, Django, Flask, .NET, GraphQL, Kafka, RabbitMQ" src="https://skillicons.dev/icons?i=spring,hibernate,nodejs,express,nestjs,fastapi,django,flask,dotnet,graphql,kafka,rabbitmq&perline=14&theme=light" height="40">
       </picture>
+      <br><sub>REST · GraphQL · gRPC · WebSockets · microservices · event-driven systems · OAuth 2.0 and JWT</sub>
     </td>
   </tr>
   <tr>
-    <td width="120"><b>Delivery</b></td>
+    <td width="150"><b>Front end</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,githubactions,maven,gradle,linux,vercel,netlify&perline=12&theme=dark">
-        <img alt="Docker, Git, GitHub, GitHub Actions, Maven, Gradle, Linux, Vercel, Netlify" src="https://skillicons.dev/icons?i=docker,git,github,githubactions,maven,gradle,linux,vercel,netlify&perline=12&theme=light" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vue,angular,svelte,redux,tailwind,sass,materialui,threejs,vite,html,css&perline=14&theme=dark">
+        <img alt="React, Next.js, Vue, Angular, Svelte, Redux, Tailwind CSS, Sass, Material UI, Three.js, Vite, HTML, CSS" src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,svelte,redux,tailwind,sass,materialui,threejs,vite,html,css&perline=14&theme=light" height="40">
       </picture>
+      <br><sub>TypeScript · TanStack Query · server components · accessibility (WCAG 2.2) · Core Web Vitals</sub>
     </td>
   </tr>
   <tr>
-    <td><b>AI</b></td>
-    <td>Claude, OpenAI, Gemini and Groq APIs (GPT-OSS, Llama) · LangGraph agents · MCP tools · structured outputs · LightGBM · pandas</td>
+    <td width="150"><b>Mobile</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio,flutter,swift,apple,react&perline=14&theme=dark">
+        <img alt="Android Studio, Flutter, Swift, iOS, React Native" src="https://skillicons.dev/icons?i=androidstudio,flutter,swift,apple,react&perline=14&theme=light" height="40">
+      </picture>
+      <br><sub>React Native and Expo · Jetpack Compose · SwiftUI · Flutter</sub>
+    </td>
   </tr>
   <tr>
-    <td><b>Mobile</b></td>
-    <td>React Native with Expo · Jetpack Compose · Retrofit · JavaFX for desktop</td>
+    <td width="150"><b>Data</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,dynamodb,sqlite,firebase,supabase,prisma&perline=14&theme=dark">
+        <img alt="PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, DynamoDB, SQLite, Firebase, Supabase, Prisma" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,dynamodb,sqlite,firebase,supabase,prisma&perline=14&theme=light" height="40">
+      </picture>
+      <br><sub>Data modelling · query tuning · migrations (Flyway, Alembic) · caching · ETL pipelines</sub>
+    </td>
   </tr>
   <tr>
-    <td><b>Back end</b></td>
-    <td>Spring Security with JWT · WebSockets (STOMP) · SQLAlchemy · Alembic · Flyway · Zod · M-Pesa Daraja</td>
+    <td width="150"><b>Cloud and DevOps</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,ansible,jenkins,githubactions,gitlab,nginx,linux,prometheus,grafana&perline=14&theme=dark">
+        <img alt="AWS, Azure, Google Cloud, Docker, Kubernetes, Terraform, Ansible, Jenkins, GitHub Actions, GitLab CI, Nginx, Linux, Prometheus, Grafana" src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,ansible,jenkins,githubactions,gitlab,nginx,linux,prometheus,grafana&perline=14&theme=light" height="40">
+      </picture>
+      <br><sub>CI/CD · infrastructure as code · containers and orchestration · monitoring, logging and tracing (OpenTelemetry)</sub>
+    </td>
   </tr>
   <tr>
-    <td><b>Front end</b></td>
-    <td>TanStack Query · React Hook Form · Leaflet maps · Motion · WebGL</td>
+    <td width="150"><b>Hosting</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,heroku&perline=14&theme=dark">
+        <img alt="Vercel, Netlify, Cloudflare, Heroku" src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,heroku&perline=14&theme=light" height="40">
+      </picture>
+      <br><sub>Render · Neon · serverless functions · CDNs</sub>
+    </td>
   </tr>
   <tr>
-    <td><b>Testing</b></td>
-    <td>JUnit · Mockito · pytest · Playwright · in-memory Postgres (PGlite)</td>
+    <td width="150"><b>Testing and tools</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=jest,vitest,cypress,selenium,postman,git,github,vscode,idea,figma,maven,gradle&perline=14&theme=dark">
+        <img alt="Jest, Vitest, Cypress, Selenium, Postman, Git, GitHub, VS Code, IntelliJ IDEA, Figma, Maven, Gradle" src="https://skillicons.dev/icons?i=jest,vitest,cypress,selenium,postman,git,github,vscode,idea,figma,maven,gradle&perline=14&theme=light" height="40">
+      </picture>
+      <br><sub>JUnit · Mockito · pytest · Playwright · unit, integration and end-to-end testing</sub>
+    </td>
   </tr>
   <tr>
-    <td><b>Automation and hosting</b></td>
-    <td>n8n · Render · Neon · Resend</td>
+    <td width="150"><b>Automation</b></td>
+    <td>n8n · Zapier · Make · Apache Airflow · GitHub Actions · webhooks and scheduled jobs</td>
   </tr>
   <tr>
-    <td><b>Also</b></td>
-    <td>OpenGL · Prolog</td>
+    <td width="150"><b>Payments</b></td>
+    <td>Stripe · M-Pesa Daraja (STK Push, callbacks)</td>
+  </tr>
+  <tr>
+    <td width="150"><b>Ways of working</b></td>
+    <td>Agile and Scrum · Git flow with pull requests and code review · test-driven development · system design</td>
   </tr>
 </table>
 
@@ -111,12 +149,20 @@ I like problems where software meets the real world: a payment that must settle 
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>Model the data first</b><br>A correct schema makes everything built on top of it simpler.</td>
-    <td width="50%" valign="top"><b>Prove it works</b><br>Tests run against real systems wherever possible, not only mocks.</td>
+    <td width="50%" valign="top"><b>Design before code</b><br>Requirements, the data model and API contracts (OpenAPI) come first, and major decisions are recorded as architecture decision records.</td>
+    <td width="50%" valign="top"><b>Clean, typed code</b><br>SOLID and clean architecture, strict typing, and linting and formatting enforced in CI, so the codebase stays easy to change.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><b>Design for failure</b><br>Timeouts, retries, empty states and bad input are part of the feature.</td>
-    <td width="50%" valign="top"><b>Leave it readable</b><br>Code, commits and docs are written for the next engineer.</td>
+    <td width="50%" valign="top"><b>Tested at every level</b><br>Unit, integration and end-to-end tests run against real dependencies on every push. Nothing ships with a red build.</td>
+    <td width="50%" valign="top"><b>Secure by default</b><br>OWASP Top 10, least-privilege access, secrets kept out of code, input validated at the edge, and dependencies scanned.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Automated delivery</b><br>CI/CD pipelines, containers and infrastructure as code, with small pull requests, code review and versioned releases.</td>
+    <td width="50%" valign="top"><b>Observable in production</b><br>Structured logs, metrics, health checks and alerts, plus performance and accessibility budgets (Core Web Vitals, WCAG 2.2).</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Built for failure</b><br>Timeouts, retries, idempotent operations and graceful empty and error states are part of every feature.</td>
+    <td width="50%" valign="top"><b>Documented for the next engineer</b><br>Clear READMEs, API docs, runbooks and meaningful commit history.</td>
   </tr>
 </table>
 
