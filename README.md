@@ -40,9 +40,9 @@ I like problems where software meets the real world: a payment that must settle 
 
 ## Toolbox
 
-<table>
+<table width="100%">
   <tr>
-    <td width="120"><b>Languages</b></td>
+    <td width="150"><b>Languages</b></td>
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,html,css&perline=12&theme=dark">
@@ -77,17 +77,35 @@ I like problems where software meets the real world: a payment that must settle 
       </picture>
     </td>
   </tr>
+  <tr>
+    <td><b>AI</b></td>
+    <td>Claude, OpenAI, Gemini and Groq APIs (GPT-OSS, Llama) · LangGraph agents · MCP tools · structured outputs · LightGBM · pandas</td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>React Native with Expo · Jetpack Compose · Retrofit · JavaFX for desktop</td>
+  </tr>
+  <tr>
+    <td><b>Back end</b></td>
+    <td>Spring Security with JWT · WebSockets (STOMP) · SQLAlchemy · Alembic · Flyway · Zod · M-Pesa Daraja</td>
+  </tr>
+  <tr>
+    <td><b>Front end</b></td>
+    <td>TanStack Query · React Hook Form · Leaflet maps · Motion · WebGL</td>
+  </tr>
+  <tr>
+    <td><b>Testing</b></td>
+    <td>JUnit · Mockito · pytest · Playwright · in-memory Postgres (PGlite)</td>
+  </tr>
+  <tr>
+    <td><b>Automation and hosting</b></td>
+    <td>n8n · Render · Neon · Resend</td>
+  </tr>
+  <tr>
+    <td><b>Also</b></td>
+    <td>OpenGL · Prolog</td>
+  </tr>
 </table>
-
-| | |
-|---|---|
-| **AI** | Claude, OpenAI, Gemini and Groq APIs (GPT-OSS, Llama) · LangGraph agents · MCP tools · structured outputs · LightGBM · pandas |
-| **Mobile** | React Native with Expo · Jetpack Compose · Retrofit · JavaFX for desktop |
-| **Back end** | Spring Security with JWT · WebSockets (STOMP) · SQLAlchemy · Alembic · Flyway · Zod · M-Pesa Daraja |
-| **Front end** | TanStack Query · React Hook Form · Leaflet maps · Motion · WebGL |
-| **Testing** | JUnit · Mockito · pytest · Playwright · in-memory Postgres (PGlite) |
-| **Automation and hosting** | n8n · Render · Neon · Resend |
-| **Also** | OpenGL · Prolog |
 
 ## How I build
 
