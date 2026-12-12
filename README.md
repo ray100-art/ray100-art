@@ -15,7 +15,7 @@ I like problems where software meets the real world: a payment that must settle 
 
 **Right now**
 
-- Software Engineer at **Global Solutions** (UK, remote), since May 2026
+- Software Engineer (contract) at **Global Solutions** (UK, remote), since May 2026
 - Building **[DevApex Technologies](https://devapextechnologies.netlify.app)**, a software company in Nairobi
 - Researching machine-learning trading strategies with walk-forward validation, and football scouting from full-match evidence
 - Before that: Software Engineer Intern at the **Ministry of Health, Kenya** (May to Aug 2026)
