@@ -1,124 +1,128 @@
-# Hi, I'm Brian Ndung'u
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Brian Ndung'u, software engineer in Nairobi, Kenya. I build AI products, full-stack platforms and mobile apps, and take them all the way to production." src="assets/header-light.svg" width="100%">
+</picture>
 
-**Full-Stack Software Engineer · AI & Machine Learning** · Computer Science, Chuka University · Kenya 🇰🇪
+<p align="center">
+  <a href="https://briandungu.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/brian-ndung-u-7a0a31345/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:ndungub058@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://wa.me/254113544825"><b>WhatsApp</b></a> &nbsp;·&nbsp;
+  <a href="https://briandungu.github.io/Brian-Ndungu-CV.pdf"><b>CV</b></a>
+</p>
 
-Good engineering starts with understanding the problem before choosing the stack. I build across
-web, mobile, desktop, systems and applied AI, choosing languages and tools for performance,
-maintainability and architectural fit rather than habit. I ship software end to end: data model,
-backend, interface, payments, tests and deployment.
+I like problems where software meets the real world: a payment that must settle exactly once, a clinical tool that has to be safe before it is clever, a parking bay that reports itself. I work across the whole stack, from the data model and API to the web and Android clients, and I use AI where it genuinely helps, with its output checked before anyone relies on it.
 
-[Portfolio](https://briandungu.github.io/) ·
-[LinkedIn](https://www.linkedin.com/in/brian-ndung-u-7a0a31345/) ·
-[Email](mailto:ndungub058@gmail.com) ·
-[WhatsApp](https://wa.me/254113544825) ·
-[CV](https://briandungu.github.io/Brian-Ndungu-CV.pdf)
+**Right now**
 
-**Experience:** Software Engineer, Global Solutions (UK, remote), May 2026 to present ·
-Software Engineer Intern, Ministry of Health, Kenya, May to Aug 2026
+- Software Engineer at **Global Solutions** (UK, remote), since May 2026
+- Building **[DevApex Technologies](https://devapextechnologies.netlify.app)**, a software company in Nairobi
+- Researching machine-learning trading strategies with walk-forward validation, and football scouting from full-match evidence
+- Before that: Software Engineer Intern at the **Ministry of Health, Kenya** (May to Aug 2026)
 
----
+## Selected work
 
-## Featured work (all live)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sokonikenya.netlify.app"><img src="assets/cards/sokoni.webp" alt="Sokoni shopping app home page with flash deals and product categories"></a>
+      <h3>Sokoni</h3>
+      <p>A shopping app for Android and the web, from one TypeScript codebase: 266 products, flash deals, checkout, order tracking, returns and reviews, plus an admin console for stock, orders and sales.</p>
+      <p><code>React Native</code> <code>Expo Router</code> <code>TypeScript</code> <code>Supabase</code></p>
+      <p><a href="https://sokonikenya.netlify.app">Live</a> · <a href="https://github.com/briandungu/SokoniApp/releases/latest/download/Sokoni.apk">Android APK</a> · <a href="https://github.com/briandungu/SokoniApp">Code</a> · <a href="https://briandungu.github.io/work/sokoni/">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://parknairobi.netlify.app"><img src="assets/cards/parknairobi.webp" alt="ParkNairobi driver dashboard with a live map of free parking bays in Nairobi"></a>
+      <h3>ParkNairobi</h3>
+      <p>Find a free bay on a live map, hold it for 15 minutes and pay with M-Pesa. Bay status comes from sensor events and reaches every open map over WebSockets. Payment callbacks are idempotent.</p>
+      <p><code>Java 21</code> <code>Spring Boot 3</code> <code>MySQL</code> <code>WebSocket</code></p>
+      <p><a href="https://parknairobi.netlify.app">Live</a> · <a href="https://github.com/briandungu/Park-Nairobi-Backend">API</a> · <a href="https://github.com/briandungu/Park-Nairobi-Frontend">Web client</a> · <a href="https://briandungu.github.io/work/parknairobi/">Case study</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://daktariassist.onrender.com"><img src="assets/cards/daktariassist.webp" alt="DaktariAssist case form beside rule-based safety scores and an AI second opinion"></a>
+      <h3>DaktariAssist</h3>
+      <p>A second opinion for clinicians. Deterministic safety scores run first, then an AI model reviews the case and returns red flags, differentials and tests as validated structured output.</p>
+      <p><code>Java 21</code> <code>Spring Boot 4</code> <code>GPT-OSS 120B</code> <code>Groq</code></p>
+      <p><a href="https://daktariassist.onrender.com">Live</a> · <a href="https://github.com/briandungu/DaktariAssist">Code</a> · <a href="https://briandungu.github.io/work/daktariassist/">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://trainsmart-fronted.vercel.app"><img src="assets/cards/trainsmart.webp" alt="TrainSMART public certificate verification page"></a>
+      <h3>TrainSMART</h3>
+      <p>A registry for healthcare-worker training: sessions, test scores, certificate approvals and a public page to verify any certificate. An independent build, not an official MoH system.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React 19</code></p>
+      <p><a href="https://trainsmart-fronted.vercel.app">Live</a> · <a href="https://github.com/briandungu/trainsmart-backend">API</a> · <a href="https://github.com/briandungu/trainsmart-fronted">Web client</a> · <a href="https://briandungu.github.io/work/trainsmart/">Case study</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://briandungu.github.io/work/ticket-operations/#demo"><img src="assets/cards/ticket-operations.webp" alt="The Ticket Operations alert-delivery workflow in n8n after a real run"></a>
+      <h3>Ticket Operations</h3>
+      <p>Five n8n workflows that run a support desk: triage, routing, deadlines, retries and alerts to Slack, Microsoft Teams or a team inbox, with a shift report every morning. Try it in the browser.</p>
+      <p><code>n8n</code> <code>PostgreSQL</code> <code>PL/pgSQL</code> <code>GitHub Actions</code></p>
+      <p><a href="https://briandungu.github.io/work/ticket-operations/#demo">Demo</a> · <a href="https://github.com/briandungu/n8n-ticket-operations">Code</a> · <a href="https://briandungu.github.io/work/ticket-operations/">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://devapextechnologies.netlify.app"><img src="assets/cards/devapex.webp" alt="DevApex Technologies home page with an M-Pesa collections dashboard"></a>
+      <h3>DevApex Technologies</h3>
+      <p>The website for my software company: eight practice areas, scroll-driven motion and a WebGL hero, with quote forms that save to PostgreSQL and send an email alert.</p>
+      <p><code>Next.js 16</code> <code>TypeScript</code> <code>WebGL</code> <code>Prisma</code></p>
+      <p><a href="https://devapextechnologies.netlify.app">Live</a> · <a href="https://github.com/briandungu/DevApex-Technologies">Code</a> · <a href="https://briandungu.github.io/work/devapex/">Case study</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://dripkenya.netlify.app"><img src="assets/cards/drip.webp" alt="DRIP online store home page with fashion categories"></a>
+      <h3>DRIP</h3>
+      <p>An online store with 173 products, guest checkout with M-Pesa STK Push or cash on delivery, order tracking by link and an admin console. Prices and stock are always worked out on the server.</p>
+      <p><code>Java 17</code> <code>Spring Boot 3</code> <code>Spring Security</code> <code>MySQL</code></p>
+      <p><a href="https://dripkenya.netlify.app">Live</a> · <a href="https://github.com/briandungu/DRIP---ECOMMERCE-BACKEND">API</a> · <a href="https://github.com/briandungu/DRIP--ECOMMERCE-FRONTED">Storefront</a> · <a href="https://briandungu.github.io/work/drip/">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hotellux-karen.onrender.com"><img src="assets/cards/hotellux.webp" alt="HotelLux Karen home page with a pool at dusk and an availability search"></a>
+      <h3>HotelLux Karen</h3>
+      <p>A booking site for a garden hotel in Nairobi: live availability, bookings with airport transfers, guest self-service and a staff dashboard. The hotel is fictional; the system works end to end.</p>
+      <p><code>React 19</code> <code>TypeScript</code> <code>Express 5</code> <code>SQLite</code></p>
+      <p><a href="https://hotellux-karen.onrender.com">Live</a> · <a href="https://briandungu.github.io/work/hotellux/">Case study</a></p>
+    </td>
+  </tr>
+</table>
 
-### [Sokoni](https://github.com/briandungu/SokoniApp): shopping app for Android and the web
-One TypeScript codebase shipped as an Android app and a website. 266 products across 14 categories,
-flash deals, search, wishlist, cart, checkout, order tracking, returns and reviews, plus an admin
-console for stock, orders and sales. Business rules such as stock limits and unpaid-order expiry are
-enforced in the database with row-level security.
-[Live site](https://sokonikenya.netlify.app) · [Download for Android](https://github.com/briandungu/SokoniApp/releases/latest/download/Sokoni.apk)
-`React Native` `Expo Router` `TypeScript` `Supabase` `PostgreSQL` `Edge Functions`
+**Also live:** [Orchestrator](https://github.com/briandungu/Orchestrator), one Android app for Claude, ChatGPT and Gemini on your own API keys, with agents that use MCP tools and automations that run on a schedule. [Download the APK](https://github.com/briandungu/Orchestrator/releases/latest/download/Orchestrator.apk) · [Case study](https://briandungu.github.io/work/orchestrator/)
 
-### [ParkNairobi](https://github.com/briandungu/Park-Nairobi-Backend): smart parking for Kenyan towns
-Find a free bay on a live map, hold it for 15 minutes and pay with **M-Pesa**. Bay status comes
-straight from sensor entry/exit events and reaches every open map in real time over WebSockets.
-Role-based access, Flyway migrations and an authenticated, idempotent payment callback.
-[Live demo](https://parknairobi.netlify.app) · [Web client](https://github.com/briandungu/Park-Nairobi-Frontend)
-`Java 21` `Spring Boot 3` `MySQL` `STOMP over WebSocket` `Leaflet` `Docker` `Flyway`
+**In progress:** [ScoutBridge AI](https://briandungu.github.io/work/scoutbridge/), football scouting where every rating shows the evidence behind it, and [CryptoBot](https://briandungu.github.io/work/cryptobot/), a trading research system with a cost-aware backtester and walk-forward validation. Both are private and I'm happy to walk through them.
 
-### [TrainSMART](https://github.com/briandungu/trainsmart-backend): registry for healthcare-worker training
-A replacement for an ageing national training registry: sessions, attendance, test scores, a
-certificate approval pipeline and a public page where anyone can verify a certificate.
-[Live demo](https://trainsmart-fronted.vercel.app) · [Web client](https://github.com/briandungu/trainsmart-fronted)
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy 2` `Alembic` `React 19` `TypeScript` `TanStack Query` `Zod`
+<sub>Free hosting: projects on Render sleep when idle, so the first load can take up to a minute.</sub>
 
-### [DaktariAssist](https://github.com/briandungu/DaktariAssist): AI clinical second opinion
-A clinician enters a case; deterministic safety scores run first, then an LLM reviews the proposed
-diagnosis and returns red flags, differentials and recommended tests as **validated structured output
-parsed into typed objects**, so the result is dependable enough to build on.
-[Live demo](https://daktariassist.onrender.com)
-`Java 21` `Spring Boot 4` `LLM integration` `GPT-OSS 120B` `Groq` `Docker` `GitHub Actions`
+## Toolbox
 
-### [DRIP](https://github.com/briandungu/DRIP---ECOMMERCE-BACKEND): online store
-173 products, guest checkout with **M-Pesa STK Push** or cash on delivery, order tracking by link and
-an admin console. JWT authentication with BCrypt-hashed passwords.
-[Live store](https://dripkenya.netlify.app) · [Storefront code](https://github.com/briandungu/DRIP--ECOMMERCE-FRONTED)
-`Java 17` `Spring Boot 3` `Spring Security` `JPA` `MySQL` `JavaScript`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,spring,fastapi,react,nextjs,nodejs,express,tailwind,astro,androidstudio,postgres,mysql,sqlite,supabase,prisma,docker,githubactions,linux,n8n,vercel,netlify&perline=9&theme=dark">
+    <img alt="Java, Kotlin, Python, TypeScript, JavaScript, C, C++, Spring, FastAPI, React, Next.js, Node.js, Express, Tailwind CSS, Astro, Android Studio, PostgreSQL, MySQL, SQLite, Supabase, Prisma, Docker, GitHub Actions, Linux, n8n, Vercel, Netlify" src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,spring,fastapi,react,nextjs,nodejs,express,tailwind,astro,androidstudio,postgres,mysql,sqlite,supabase,prisma,docker,githubactions,linux,n8n,vercel,netlify&perline=9&theme=light">
+  </picture>
+</p>
 
-### HotelLux Karen: booking site for a garden hotel in Nairobi
-Live room availability, bookings with airport transfers, self-service changes for guests and a
-staff dashboard.
-[Live site](https://hotellux-karen.onrender.com)
-`React 19` `TypeScript` `Vite` `Tailwind CSS 4` `Node.js` `Express 5` `Zod` `SQLite`
+<p align="center"><sub>Also: LLM APIs (Claude, GPT-OSS, Llama) · structured outputs · AI agents · LightGBM · pandas · React Native with Expo · Jetpack Compose · JavaFX · M-Pesa Daraja · Flyway · Alembic · Playwright · OpenGL · Prolog</sub></p>
 
-<details>
-<summary><b>More projects</b></summary>
-
-- **In progress:** ScoutBridge AI (football scouting from full-match evidence), CryptoBot (trading research with walk-forward validation), Orchestrator (Android app for chatting with AI models using your own keys)
-- **School Record Management System:** JavaFX desktop app for students, teachers, grades, attendance and fees, with role-based access and PostgreSQL
-- [Expert Diagnostic System](https://github.com/briandungu/ExpertDiagnosticSystem): Prolog rule-based expert system that diagnoses 11 computer faults and explains its reasoning chain
-- [DevApex Technologies](https://github.com/briandungu/DevApex-Technologies): company website
-- [Tournament Sort](https://github.com/briandungu/TournamentSortAlgorithm): O(n log n) knockout-bracket sort in C++
-- [Selection Sort](https://github.com/briandungu/SelectionSortAlgorithm): strict ANSI C with heap allocation and input validation
-
-</details>
-
----
-
-## What I bring
-
-**Full-stack web engineering:** scalable backends, secure service design, authentication and
-role-based access, mobile-money payment flows with idempotent callbacks, and responsive interfaces.
-
-**Mobile & desktop:** cross-platform apps with React Native and Expo, native Android with Kotlin and
-Jetpack Compose, and JavaFX desktop applications.
-
-**Applied AI & data systems:** LLM integration (Claude, GPT-OSS, Llama), prompt engineering,
-validated model output, AI agents, WhatsApp AI chatbots, machine learning with LightGBM and pandas,
-backtesting and walk-forward validation.
-
-**Automation:** webhook workflows, data pipelines, scheduled jobs and CI/CD.
-
-**Low-level & systems:** C and C++ systems programming, OpenGL graphics, Linux.
-
-**Engineering practice:** systems design, software architecture and infrastructure, relational data
-modelling, automated testing at every level, clear documentation, and working directly with
-non-technical stakeholders.
-
----
-
-## Tech stack
+## How I build
 
 | | |
 |---|---|
-| **Languages** | Python · Java · Kotlin · TypeScript · JavaScript · C · C++ · SQL and PL/pgSQL · PHP · Prolog · HTML and CSS · Bash · PowerShell |
-| **Web** | React · Next.js · Astro · Tailwind CSS · Spring Boot · FastAPI · Flask · Node.js with Express |
-| **Mobile** | React Native with Expo · Android with Kotlin and Jetpack Compose |
-| **AI / ML** | LLM APIs (Claude, GPT-OSS, Llama via Groq) · structured outputs · AI agents · LightGBM · pandas · expert systems |
-| **Data** | PostgreSQL · MySQL · SQLite · TiDB · Supabase · Flyway · Alembic · Prisma |
-| **Testing** | JUnit 5 · pytest · Vitest · Testing Library · Playwright |
-| **Delivery** | Docker · Nginx · GitHub Actions · Render · Netlify · Vercel · EAS Build · M-Pesa Daraja · Linux |
-| **Desktop & systems** | JavaFX · OpenGL |
+| **Model the data first** | A correct schema makes everything built on top of it simpler. |
+| **Prove it works** | Tests run against real systems wherever possible, not only mocks. |
+| **Design for failure** | Timeouts, retries, empty states and bad input are part of the feature. |
+| **Leave it readable** | Code, commits and docs are written for the next engineer. |
 
----
+<br>
 
-## How I work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/briandungu/briandungu/output/github-snake-dark.svg">
+  <img alt="A snake moving across Brian's GitHub contribution graph" src="https://raw.githubusercontent.com/briandungu/briandungu/output/github-snake.svg" width="100%">
+</picture>
 
-- **Model the data first.** A correct schema makes everything built on top of it simpler.
-- **Prove it works.** Tests run against real systems wherever possible, not only mocks.
-- **Design for failure.** Timeouts, retries, empty states and bad input are part of the feature.
-- **Leave it readable.** Code, commits and docs are written for the next engineer.
-
----
-
-**Open to** software engineering roles, technical consulting and freelance MVP builds.
-The fastest way to reach me is [email](mailto:ndungub058@gmail.com).
+<p align="center">
+  Open to software engineering roles, technical consulting and freelance builds.<br>
+  The fastest way to reach me is <a href="mailto:ndungub058@gmail.com">email</a>.
+</p>
