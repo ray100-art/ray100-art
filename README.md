@@ -99,21 +99,25 @@ I like problems where software meets the real world: a payment that must settle 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,spring,fastapi,react,nextjs,nodejs,express,tailwind,astro,androidstudio,postgres,mysql,sqlite,supabase,prisma,docker,githubactions,linux,n8n,vercel,netlify&perline=9&theme=dark">
-    <img alt="Java, Kotlin, Python, TypeScript, JavaScript, C, C++, Spring, FastAPI, React, Next.js, Node.js, Express, Tailwind CSS, Astro, Android Studio, PostgreSQL, MySQL, SQLite, Supabase, Prisma, Docker, GitHub Actions, Linux, n8n, Vercel, Netlify" src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,spring,fastapi,react,nextjs,nodejs,express,tailwind,astro,androidstudio,postgres,mysql,sqlite,supabase,prisma,docker,githubactions,linux,n8n,vercel,netlify&perline=9&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,spring,fastapi,react,nextjs,nodejs,express,tailwind,astro,androidstudio,postgres,mysql,sqlite,supabase,prisma,docker,githubactions,linux,vercel,netlify&perline=9&theme=dark">
+    <img alt="Java, Kotlin, Python, TypeScript, JavaScript, C, C++, Spring, FastAPI, React, Next.js, Node.js, Express, Tailwind CSS, Astro, Android Studio, PostgreSQL, MySQL, SQLite, Supabase, Prisma, Docker, GitHub Actions, Linux, Vercel, Netlify" src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,c,cpp,spring,fastapi,react,nextjs,nodejs,express,tailwind,astro,androidstudio,postgres,mysql,sqlite,supabase,prisma,docker,githubactions,linux,vercel,netlify&perline=9&theme=light">
   </picture>
 </p>
 
-<p align="center"><sub>Also: LLM APIs (Claude, GPT-OSS, Llama) · structured outputs · AI agents · LightGBM · pandas · React Native with Expo · Jetpack Compose · JavaFX · M-Pesa Daraja · Flyway · Alembic · Playwright · OpenGL · Prolog</sub></p>
+<p align="center"><sub>Also: n8n · LLM APIs (Claude, GPT-OSS, Llama) · structured outputs · AI agents · LightGBM · pandas · React Native with Expo · Jetpack Compose · JavaFX · M-Pesa Daraja · Flyway · Alembic · Playwright · OpenGL · Prolog</sub></p>
 
 ## How I build
 
-| | |
-|---|---|
-| **Model the data first** | A correct schema makes everything built on top of it simpler. |
-| **Prove it works** | Tests run against real systems wherever possible, not only mocks. |
-| **Design for failure** | Timeouts, retries, empty states and bad input are part of the feature. |
-| **Leave it readable** | Code, commits and docs are written for the next engineer. |
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Model the data first</b><br>A correct schema makes everything built on top of it simpler.</td>
+    <td width="50%" valign="top"><b>Prove it works</b><br>Tests run against real systems wherever possible, not only mocks.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Design for failure</b><br>Timeouts, retries, empty states and bad input are part of the feature.</td>
+    <td width="50%" valign="top"><b>Leave it readable</b><br>Code, commits and docs are written for the next engineer.</td>
+  </tr>
+</table>
 
 <br>
 
